@@ -1,0 +1,16 @@
+Date : 04-02-2026	Generation Time : 17-09-38
+
+Available Stocks :
+
+Products 	 Code 	XS	S	M	L	XL	
+===========================================================
+Jacket		10223	9	10	0	13	2	 Low Quantity Alert!
+Sweater		10865	16	20	22	13	24	
+Hoodie		64749	3	0	29	3	34	 Low Quantity Alert!
+Coat		63827	18	39	24	21	44	
+Jogger 		73928	49	51	52	5	5	
+Scarf		62728	9	11	22	13	14	
+Gloves		25376	20	21	22	23	24	
+Socks		98390	3	31	30	33	34	 Low Quantity Alert!
+Beanie		78302	40	21	42	43	24	
+Duvet		63787	48	51	2	53	54	 Low Quantity Alert!

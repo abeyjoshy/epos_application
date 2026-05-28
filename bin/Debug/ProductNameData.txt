@@ -1,0 +1,10 @@
+Jacket
+Sweater
+Hoodie
+Coat
+Jogger 
+Scarf
+Gloves
+Socks
+Beanie
+Duvet
